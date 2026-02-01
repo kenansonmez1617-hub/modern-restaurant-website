@@ -33,14 +33,14 @@ Bu proje, frontend geliştirme yolculuğumdaki modern bir proje olup HTML, CSS v
 </ul>
 <hr>
 <h2>📸 Proje Önizleme</h2>
-<p>
+
 ![](restaurant.png)
-</p>
+
 <hr>
 <h2>⚙️ Canlı Demo</h2>
-<p>
+
 ![](restaurant.gif)
-</p>
+
 <hr>
 <h2>📁 Proje Yapısı</h2>
 <pre>
